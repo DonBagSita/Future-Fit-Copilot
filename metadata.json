@@ -1,0 +1,6 @@
+{
+  "name": "Learner Compass — Future Fit Learning Solutions",
+  "description": "Mobile-first educational guidance, unified onboarding, immutable psychometric assessment insights, Kenya DPA 2019 privacy governance, and Buddy AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

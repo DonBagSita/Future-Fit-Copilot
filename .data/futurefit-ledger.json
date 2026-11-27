@@ -1,0 +1,905 @@
+{
+  "users": {
+    "22222222-2222-4222-8222-222222222222": {
+      "id": "22222222-2222-4222-8222-222222222222",
+      "email": "alex.kamau@greenwood.synth.ke",
+      "phoneE164": "+254700000101",
+      "passwordHash": "45cfc2e24bd880a22426ead5c04cf9873d3576c35369d13ff4c8a7b2b267a29a",
+      "contactVerifiedAt": "2026-11-18T21:23:51.818Z",
+      "firstName": "Alex",
+      "middleName": "Mwangi",
+      "surname": "Kamau",
+      "dateOfBirth": "2010-05-14",
+      "isMinor": true,
+      "learningStage": "Grade 10",
+      "role": "learner",
+      "schoolId": "11111111-1111-4111-8111-111111111111",
+      "schoolName": "Greenwood High School",
+      "schoolStatus": "verified",
+      "learnerUpi": "SYNTH-UPI-KE-0001",
+      "upiAuthoritySource": "school_roster",
+      "upiStatus": "verified",
+      "teacherLinkCode": "FF-INV-9K4P",
+      "teacherName": "Ms. Grace Achieng (TCH-482910)",
+      "teacherLinkStatus": "active",
+      "guardianName": "Samuel Kamau",
+      "guardianRelation": "parent",
+      "guardianLinkStatus": "verified",
+      "currentStage": "S15_COMPLETED",
+      "completedStages": [
+        "S02_REGISTER",
+        "S03_CONTACT_VERIFY",
+        "S04_CORE_IDENTITY",
+        "S05_ROLE_SELECT",
+        "S08_SCHOOL",
+        "S09_UPI_LINK",
+        "S10_ASSESSMENT",
+        "S11_TEACHER_LINK",
+        "S12_GUARDIAN_LINK",
+        "S13_CONSENT_PRIVACY",
+        "S14_PROFILE_REVIEW",
+        "S15_COMPLETED"
+      ],
+      "onboardingCompleted": true,
+      "interests": [
+        "Science & Technology",
+        "Systems Design"
+      ],
+      "learningPreference": "Balanced · 15 min/day steady",
+      "aspiration": "Software Engineering",
+      "createdAt": "2026-11-18T21:23:51.818Z",
+      "careerCluster": "technology_software",
+      "learningPace": "balanced",
+      "subjectBaseline": {
+        "mathematics_logic": 4,
+        "computer_science": 5,
+        "physics_mechanics": 3
+      }
+    },
+    "33333333-3333-4333-8333-333333333333": {
+      "id": "33333333-3333-4333-8333-333333333333",
+      "email": "grace.achieng@greenwood.synth.ke",
+      "phoneE164": "+254700000303",
+      "passwordHash": "89e4e02977ab652c1530954176e8b0f7d9c93ab0efa520628c0e8b2542f0b8be",
+      "contactVerifiedAt": "2026-11-18T21:35:30.260Z",
+      "firstName": "Grace",
+      "middleName": "Atieno",
+      "surname": "Achieng",
+      "dateOfBirth": "1988-09-12",
+      "isMinor": false,
+      "learningStage": "Senior Secondary Educator",
+      "role": "teacher",
+      "schoolId": "11111111-1111-4111-8111-111111111111",
+      "schoolName": "Greenwood High School",
+      "schoolStatus": "verified",
+      "learnerUpi": null,
+      "upiAuthoritySource": null,
+      "upiStatus": "none",
+      "teacherCode": "TCH-482910",
+      "teacherDesignation": "STEM & Career Guidance Lead",
+      "teacherSubjects": [
+        "Computer Studies",
+        "Mathematics"
+      ],
+      "teacherGrades": [
+        "Grade 10B",
+        "Grade 11A"
+      ],
+      "teacherDevelopmentGoals": [
+        "Differentiated STEM Guidance",
+        "Curriculum Alignment"
+      ],
+      "teacherVerificationStatus": "verified",
+      "teacherLinkCode": null,
+      "teacherName": "Ms. Grace Achieng (TCH-482910)",
+      "teacherLinkStatus": "active",
+      "guardianName": null,
+      "guardianRelation": null,
+      "guardianLinkStatus": "none",
+      "currentStage": "S15_COMPLETED",
+      "completedStages": [
+        "S02_REGISTER",
+        "S03_CONTACT_VERIFY",
+        "S04_CORE_IDENTITY",
+        "S05_ROLE_SELECT",
+        "S08_SCHOOL",
+        "S10T_TEACHER_ID",
+        "S13_CONSENT_PRIVACY",
+        "S14_PROFILE_REVIEW",
+        "S15_COMPLETED"
+      ],
+      "onboardingCompleted": true,
+      "interests": [
+        "Curriculum Alignment",
+        "Differentiated Support",
+        "Career Guidance"
+      ],
+      "learningPreference": "Cohort insights",
+      "aspiration": "STEM Mentorship",
+      "createdAt": "2026-11-18T21:35:30.260Z"
+    },
+    "44444444-4444-4444-8444-444444444444": {
+      "id": "44444444-4444-4444-8444-444444444444",
+      "email": "samuel.kamau@family.synth.ke",
+      "phoneE164": "+254700000404",
+      "passwordHash": "fd1ff69b6bc94076849f6e1a78744874981fa4c2aadac2921ee1e21d5aac595a",
+      "contactVerifiedAt": "2026-11-27T20:05:23.622Z",
+      "firstName": "Samuel",
+      "middleName": "Kariuki",
+      "surname": "Kamau",
+      "dateOfBirth": "1980-03-19",
+      "isMinor": false,
+      "learningStage": "Parent / Legal Guardian",
+      "role": "parent",
+      "schoolId": "11111111-1111-4111-8111-111111111111",
+      "schoolName": "Greenwood High School",
+      "schoolStatus": "verified",
+      "learnerUpi": null,
+      "upiAuthoritySource": null,
+      "upiStatus": "none",
+      "teacherLinkCode": null,
+      "teacherName": null,
+      "teacherLinkStatus": "none",
+      "guardianName": null,
+      "guardianRelation": "parent",
+      "guardianLinkStatus": "verified",
+      "linkedLearnerIds": [
+        "22222222-2222-4222-8222-222222222222"
+      ],
+      "guardianConsentAcknowledgedAt": "2026-11-27T20:05:23.622Z",
+      "currentStage": "S15_COMPLETED",
+      "completedStages": [
+        "S15_COMPLETED"
+      ],
+      "onboardingCompleted": true,
+      "interests": [
+        "STEM University Readiness",
+        "Learner Safety"
+      ],
+      "learningPreference": "Guardian summary",
+      "aspiration": "Support Alex career exploration",
+      "createdAt": "2026-11-27T20:05:23.622Z"
+    },
+    "66666666-6666-4666-8666-666666666666": {
+      "id": "66666666-6666-4666-8666-666666666666",
+      "email": "david.omondi@greenwood.synth.ke",
+      "phoneE164": "+254700000505",
+      "passwordHash": "da3a07d3e7513bf35ff5ff0144d8cbdb4216b3f571f98969a29a7aa1dab08acd",
+      "contactVerifiedAt": "2026-11-27T20:05:23.622Z",
+      "firstName": "David",
+      "middleName": "Otieno",
+      "surname": "Omondi",
+      "dateOfBirth": "1978-07-04",
+      "isMinor": false,
+      "learningStage": "School Administrator",
+      "role": "school_admin",
+      "schoolId": "11111111-1111-4111-8111-111111111111",
+      "schoolName": "Greenwood High School",
+      "schoolStatus": "verified",
+      "learnerUpi": null,
+      "upiAuthoritySource": null,
+      "upiStatus": "none",
+      "teacherCode": "ADM-001042",
+      "teacherDesignation": "Director of Academic Records & Guidance",
+      "teacherVerificationStatus": "verified",
+      "teacherLinkCode": null,
+      "teacherName": null,
+      "teacherLinkStatus": "none",
+      "guardianName": null,
+      "guardianRelation": null,
+      "guardianLinkStatus": "none",
+      "currentStage": "S15_COMPLETED",
+      "completedStages": [
+        "S15_COMPLETED"
+      ],
+      "onboardingCompleted": true,
+      "interests": [
+        "School Governance",
+        "Kenya DPA 2019 Compliance"
+      ],
+      "learningPreference": "Institutional verification",
+      "aspiration": "Verified School Nexus operations",
+      "createdAt": "2026-11-27T20:05:23.622Z"
+    },
+    "22222222-2222-4222-8222-222222222202": {
+      "id": "22222222-2222-4222-8222-222222222202",
+      "email": "brenda.wanjiru@greenwood.synth.ke",
+      "phoneE164": "+254700000202",
+      "passwordHash": "45cfc2e24bd880a22426ead5c04cf9873d3576c35369d13ff4c8a7b2b267a29a",
+      "contactVerifiedAt": "2026-11-18T21:35:30.260Z",
+      "firstName": "Brenda",
+      "middleName": "",
+      "surname": "Wanjiru",
+      "dateOfBirth": "2010-11-03",
+      "isMinor": true,
+      "learningStage": "Grade 10B",
+      "role": "learner",
+      "schoolId": "11111111-1111-4111-8111-111111111111",
+      "schoolName": "Greenwood High School",
+      "schoolStatus": "verified",
+      "learnerUpi": "SYNTH-UPI-KE-0002",
+      "upiAuthoritySource": "school_roster",
+      "upiStatus": "verified",
+      "teacherLinkCode": "FF-INV-9K4P",
+      "teacherName": "Ms. Grace Achieng (TCH-482910)",
+      "teacherLinkStatus": "active",
+      "guardianName": "Esther Wanjiru",
+      "guardianRelation": "parent",
+      "guardianLinkStatus": "verified",
+      "currentStage": "S15_COMPLETED",
+      "completedStages": [
+        "S15_COMPLETED"
+      ],
+      "onboardingCompleted": true,
+      "interests": [
+        "Arts & Creativity",
+        "Digital Media"
+      ],
+      "learningPreference": "Visual Diagrams & Storytelling",
+      "aspiration": "Digital Product & UX Design",
+      "createdAt": "2026-11-18T21:35:30.260Z"
+    },
+    "22222222-2222-4222-8222-222222222203": {
+      "id": "22222222-2222-4222-8222-222222222203",
+      "email": "brian.ochieng@greenwood.synth.ke",
+      "phoneE164": "+254700000203",
+      "passwordHash": "45cfc2e24bd880a22426ead5c04cf9873d3576c35369d13ff4c8a7b2b267a29a",
+      "contactVerifiedAt": "2026-11-18T21:35:30.260Z",
+      "firstName": "Brian",
+      "middleName": "",
+      "surname": "Ochieng",
+      "dateOfBirth": "2009-02-22",
+      "isMinor": true,
+      "learningStage": "Grade 11A",
+      "role": "learner",
+      "schoolId": "11111111-1111-4111-8111-111111111111",
+      "schoolName": "Greenwood High School",
+      "schoolStatus": "verified",
+      "learnerUpi": "SYNTH-UPI-KE-0003",
+      "upiAuthoritySource": "school_roster",
+      "upiStatus": "verified",
+      "teacherLinkCode": "FF-INV-9K4P",
+      "teacherName": "Ms. Grace Achieng (TCH-482910)",
+      "teacherLinkStatus": "pending",
+      "guardianName": "Peter Ochieng",
+      "guardianRelation": "parent",
+      "guardianLinkStatus": "verified",
+      "currentStage": "S15_COMPLETED",
+      "completedStages": [
+        "S15_COMPLETED"
+      ],
+      "onboardingCompleted": true,
+      "interests": [
+        "Business & Finance"
+      ],
+      "learningPreference": "Structured Quantitative Analysis",
+      "aspiration": "FinTech & Quantitative Analysis",
+      "createdAt": "2026-11-18T21:35:30.260Z"
+    }
+  },
+  "sessions": {
+    "demo-token-alex": "22222222-2222-4222-8222-222222222222",
+    "demo-token-teacher": "33333333-3333-4333-8333-333333333333",
+    "demo-token-parent": "44444444-4444-4444-8444-444444444444",
+    "demo-token-admin": "66666666-6666-4666-8666-666666666666"
+  },
+  "schools": [
+    {
+      "id": "11111111-1111-4111-8111-111111111111",
+      "schoolCode": "KE-NRB-001",
+      "name": "Greenwood High School",
+      "county": "Nairobi",
+      "schoolType": "National Secondary",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "11111111-1111-4111-8111-222222222222",
+      "schoolCode": "KE-KMB-014",
+      "name": "St. Mary's Academy",
+      "county": "Kiambu",
+      "schoolType": "Private Secondary",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "11111111-1111-4111-8111-333333333333",
+      "schoolCode": "KE-NKU-008",
+      "name": "Hillcrest Secondary School",
+      "county": "Nakuru",
+      "schoolType": "Extra-County Secondary",
+      "verificationStatus": "verified"
+    }
+  ],
+  "assessments": [
+    {
+      "id": "99999999-9999-4999-8999-999999999901",
+      "learnerUserId": "22222222-2222-4222-8222-222222222222",
+      "schoolId": "11111111-1111-4111-8111-111111111111",
+      "title": "Future Fit Comprehensive Psychometric Profile",
+      "version": 1,
+      "supersedesRecordId": null,
+      "provenanceType": "direct_api",
+      "authenticityStatus": "verified",
+      "certifiedBy": "Future Fit Assessment Connector",
+      "certifiedAt": "2026-11-18T21:23:51.818Z",
+      "sha256Hash": "33f50f5cd82f329527773f01a8802598aaa3ded74933c6767a740380e42a458b",
+      "dimensions": [
+        {
+          "id": "dim-1",
+          "dimensionType": "strength",
+          "dimensionKey": "analytical_thinking",
+          "displayLabel": "Analytical Thinking",
+          "scoreNumeric": 89,
+          "scoreBand": "High Aptitude"
+        },
+        {
+          "id": "dim-2",
+          "dimensionType": "strength",
+          "dimensionKey": "problem_solving",
+          "displayLabel": "Systems Problem Solving",
+          "scoreNumeric": 86,
+          "scoreBand": "Strong"
+        },
+        {
+          "id": "dim-3",
+          "dimensionType": "aptitude",
+          "dimensionKey": "numerical_reasoning",
+          "displayLabel": "Numerical & Logic Reasoning",
+          "scoreNumeric": 84,
+          "scoreBand": "Above Benchmark"
+        },
+        {
+          "id": "dim-4",
+          "dimensionType": "interest",
+          "dimensionKey": "tech_design",
+          "displayLabel": "Technology & Product Design",
+          "scoreNumeric": 91,
+          "scoreBand": "Primary Interest"
+        },
+        {
+          "id": "dim-5",
+          "dimensionType": "development_area",
+          "dimensionKey": "public_speaking",
+          "displayLabel": "Technical Storytelling & Presentation",
+          "scoreNumeric": 66,
+          "scoreBand": "Growth Focus"
+        },
+        {
+          "id": "dim-6",
+          "dimensionType": "career_match",
+          "dimensionKey": "software_engineering",
+          "displayLabel": "Software Engineering",
+          "scoreNumeric": 92,
+          "scoreBand": "Primary Career Match"
+        },
+        {
+          "id": "dim-7",
+          "dimensionType": "career_match",
+          "dimensionKey": "data_science",
+          "displayLabel": "Data Science & AI Systems",
+          "scoreNumeric": 87,
+          "scoreBand": "Strong Career Match"
+        }
+      ],
+      "createdAt": "2026-11-18T21:23:51.818Z"
+    },
+    {
+      "id": "99999999-9999-4999-8999-999999999902",
+      "learnerUserId": "22222222-2222-4222-8222-222222222202",
+      "schoolId": "11111111-1111-4111-8111-111111111111",
+      "title": "Future Fit Comprehensive Psychometric Profile",
+      "version": 1,
+      "supersedesRecordId": null,
+      "provenanceType": "direct_api",
+      "authenticityStatus": "verified",
+      "certifiedBy": "Future Fit Assessment Connector",
+      "certifiedAt": "2026-11-27T20:05:23.622Z",
+      "sha256Hash": "abb72a5c43d63cd34ea76d20d65350b90f1f6b506ffd77bbbeb8fdf459827a21",
+      "dimensions": [
+        {
+          "id": "dim-br-1",
+          "dimensionType": "strength",
+          "dimensionKey": "creative_synthesis",
+          "displayLabel": "Creative Problem Framing",
+          "scoreNumeric": 93,
+          "scoreBand": "High Aptitude"
+        },
+        {
+          "id": "dim-br-2",
+          "dimensionType": "strength",
+          "dimensionKey": "visual_storytelling",
+          "displayLabel": "Visual Communication & Storytelling",
+          "scoreNumeric": 90,
+          "scoreBand": "Strong"
+        },
+        {
+          "id": "dim-br-3",
+          "dimensionType": "interest",
+          "dimensionKey": "digital_product_design",
+          "displayLabel": "Human-Centered Design",
+          "scoreNumeric": 89,
+          "scoreBand": "Primary Interest"
+        },
+        {
+          "id": "dim-br-4",
+          "dimensionType": "development_area",
+          "dimensionKey": "quantitative_modeling",
+          "displayLabel": "Structured Quantitative Modeling",
+          "scoreNumeric": 70,
+          "scoreBand": "Growth Focus"
+        },
+        {
+          "id": "dim-br-5",
+          "dimensionType": "career_match",
+          "dimensionKey": "ux_product_design",
+          "displayLabel": "Digital Product & UX Design",
+          "scoreNumeric": 91,
+          "scoreBand": "Primary Career Match"
+        }
+      ],
+      "createdAt": "2026-11-27T20:05:23.622Z"
+    },
+    {
+      "id": "99999999-9999-4999-8999-999999999904",
+      "learnerUserId": "22222222-2222-4222-8222-222222222202",
+      "schoolId": "11111111-1111-4111-8111-111111111111",
+      "title": "Uploaded Term 2 Career Aptitude Supplement (PDF Scan)",
+      "version": 2,
+      "supersedesRecordId": "99999999-9999-4999-8999-999999999902",
+      "provenanceType": "user_upload_human_verified",
+      "authenticityStatus": "pending_review",
+      "certifiedBy": null,
+      "certifiedAt": null,
+      "sha256Hash": "7dd76dc7bb3d8d749a92b024555e8ab07f237562ed54bf36a02e1a8939432f9e",
+      "dimensions": [
+        {
+          "id": "dim-br-u1",
+          "dimensionType": "strength",
+          "dimensionKey": "creative_synthesis",
+          "displayLabel": "Creative Problem Framing",
+          "scoreNumeric": 94,
+          "scoreBand": "Candidate (Pending Certification)"
+        },
+        {
+          "id": "dim-br-u2",
+          "dimensionType": "career_match",
+          "dimensionKey": "interaction_design",
+          "displayLabel": "Interaction & Media Architecture",
+          "scoreNumeric": 92,
+          "scoreBand": "Candidate Match"
+        }
+      ],
+      "createdAt": "2026-11-27T20:05:23.622Z"
+    },
+    {
+      "id": "99999999-9999-4999-8999-999999999903",
+      "learnerUserId": "22222222-2222-4222-8222-222222222203",
+      "schoolId": "11111111-1111-4111-8111-111111111111",
+      "title": "Future Fit Psychometric Profile",
+      "version": 1,
+      "supersedesRecordId": null,
+      "provenanceType": "direct_api",
+      "authenticityStatus": "verified",
+      "certifiedBy": "Future Fit Assessment Connector",
+      "certifiedAt": "2026-11-27T20:05:23.622Z",
+      "sha256Hash": "2f31a2e1a8c3df4154116313dd423f8ba1c1f9f55c40984c4a13d94fc0042560",
+      "dimensions": [
+        {
+          "id": "dim-b-1",
+          "dimensionType": "strength",
+          "dimensionKey": "quantitative_reasoning",
+          "displayLabel": "Quantitative Analysis",
+          "scoreNumeric": 88,
+          "scoreBand": "High Aptitude"
+        },
+        {
+          "id": "dim-b-2",
+          "dimensionType": "career_match",
+          "dimensionKey": "fintech",
+          "displayLabel": "FinTech & Quantitative Analysis",
+          "scoreNumeric": 85,
+          "scoreBand": "Strong Career Match"
+        }
+      ],
+      "createdAt": "2026-11-27T20:05:23.622Z"
+    }
+  ],
+  "importJobs": [],
+  "consents": {
+    "22222222-2222-4222-8222-222222222222": {
+      "core_account_processing": true,
+      "psychometric_assessment": true,
+      "teacher_insight_sharing": true,
+      "guardian_visibility": true,
+      "buddy_ai_guidance": true,
+      "policyVersion": "KE-DPA-2019-v1.2",
+      "updatedAt": "2026-11-18T21:23:51.818Z",
+      "updatedByUserId": "22222222-2222-4222-8222-222222222222"
+    },
+    "22222222-2222-4222-8222-222222222202": {
+      "core_account_processing": true,
+      "psychometric_assessment": true,
+      "teacher_insight_sharing": true,
+      "guardian_visibility": true,
+      "buddy_ai_guidance": true,
+      "policyVersion": "KE-DPA-2019-v1.2",
+      "updatedAt": "2026-11-18T21:35:30.260Z",
+      "updatedByUserId": "22222222-2222-4222-8222-222222222202"
+    },
+    "22222222-2222-4222-8222-222222222203": {
+      "core_account_processing": true,
+      "psychometric_assessment": true,
+      "teacher_insight_sharing": false,
+      "guardian_visibility": true,
+      "buddy_ai_guidance": true,
+      "policyVersion": "KE-DPA-2019-v1.2",
+      "updatedAt": "2026-11-18T21:35:30.260Z",
+      "updatedByUserId": "22222222-2222-4222-8222-222222222203"
+    },
+    "33333333-3333-4333-8333-333333333333": {
+      "core_account_processing": true,
+      "psychometric_assessment": false,
+      "teacher_insight_sharing": true,
+      "guardian_visibility": false,
+      "buddy_ai_guidance": true,
+      "policyVersion": "KE-DPA-2019-v1.2",
+      "updatedAt": "2026-11-18T21:35:30.260Z",
+      "updatedByUserId": "33333333-3333-4333-8333-333333333333"
+    },
+    "44444444-4444-4444-8444-444444444444": {
+      "core_account_processing": true,
+      "psychometric_assessment": false,
+      "teacher_insight_sharing": false,
+      "guardian_visibility": true,
+      "buddy_ai_guidance": false,
+      "policyVersion": "KE-DPA-2019-v1.2",
+      "updatedAt": "2026-11-27T20:05:23.622Z",
+      "updatedByUserId": "44444444-4444-4444-8444-444444444444"
+    },
+    "66666666-6666-4666-8666-666666666666": {
+      "core_account_processing": true,
+      "psychometric_assessment": false,
+      "teacher_insight_sharing": false,
+      "guardian_visibility": false,
+      "buddy_ai_guidance": false,
+      "policyVersion": "KE-DPA-2019-v1.2",
+      "updatedAt": "2026-11-27T20:05:23.622Z",
+      "updatedByUserId": "66666666-6666-4666-8666-666666666666"
+    }
+  },
+  "milestones": [
+    {
+      "id": "ms-1",
+      "learnerUserId": "22222222-2222-4222-8222-222222222222",
+      "title": "Learn basic Python & algorithmic logic",
+      "category": "Software Engineering",
+      "dueDays": 0,
+      "isCompleted": true,
+      "sourceType": "learner",
+      "completedAt": "2026-11-18T21:23:51.818Z",
+      "createdAt": "2026-11-18T21:23:51.818Z"
+    },
+    {
+      "id": "ms-2",
+      "learnerUserId": "22222222-2222-4222-8222-222222222222",
+      "title": "Complete a problem-solving web mini-project",
+      "category": "Software Engineering",
+      "dueDays": 0,
+      "isCompleted": true,
+      "sourceType": "learner",
+      "completedAt": "2026-11-18T21:23:51.818Z",
+      "createdAt": "2026-11-18T21:23:51.818Z"
+    },
+    {
+      "id": "ms-3",
+      "learnerUserId": "22222222-2222-4222-8222-222222222222",
+      "title": "Explore Kenyan & global university computing pathways",
+      "category": "Career Exploration",
+      "dueDays": 7,
+      "isCompleted": false,
+      "sourceType": "teacher",
+      "completedAt": null,
+      "createdAt": "2026-11-18T21:23:51.818Z"
+    },
+    {
+      "id": "ms-4",
+      "learnerUserId": "22222222-2222-4222-8222-222222222222",
+      "title": "Join Greenwood STEM coding club showcase",
+      "category": "Portfolio",
+      "dueDays": 14,
+      "isCompleted": false,
+      "sourceType": "learner",
+      "completedAt": null,
+      "createdAt": "2026-11-18T21:23:51.818Z"
+    },
+    {
+      "id": "ms-b1",
+      "learnerUserId": "22222222-2222-4222-8222-222222222202",
+      "title": "Sketch wireframes for a school library companion app",
+      "category": "Digital Product & UX Design",
+      "dueDays": 0,
+      "isCompleted": true,
+      "sourceType": "learner",
+      "completedAt": "2026-11-27T20:05:23.622Z",
+      "createdAt": "2026-11-27T20:05:23.622Z"
+    },
+    {
+      "id": "ms-b2",
+      "learnerUserId": "22222222-2222-4222-8222-222222222202",
+      "title": "Conduct 3 peer usability interviews in Grade 10B",
+      "category": "User Research",
+      "dueDays": 5,
+      "isCompleted": false,
+      "sourceType": "teacher",
+      "completedAt": null,
+      "createdAt": "2026-11-27T20:05:23.622Z"
+    }
+  ],
+  "proposals": [],
+  "chatMessages": [
+    {
+      "id": "chat-welcome-1",
+      "learnerUserId": "22222222-2222-4222-8222-222222222222",
+      "role": "assistant",
+      "text": "Hello Alex! Your verified Future Fit profile highlights strong Analytical Thinking and Technology & Product Design interests. Ask me to explain your results, explore careers, or suggest skills for your roadmap.",
+      "createdAt": "2026-11-18T21:23:51.818Z"
+    }
+  ],
+  "teacherInvitations": [
+    {
+      "id": "inv-fff81a86",
+      "inviteCode": "FF-INV-5C74",
+      "teacherUserId": "33333333-3333-4333-8333-333333333333",
+      "teacherName": "Ms. Grace Achieng",
+      "schoolId": "11111111-1111-4111-8111-111111111111",
+      "schoolName": "Greenwood High School",
+      "className": "Grade 10 Physics",
+      "scopeType": "class",
+      "maxUses": 30,
+      "usesCount": 0,
+      "expiresAt": "2026-11-25T21:35:35.685Z",
+      "status": "revoked",
+      "createdAt": "2026-11-18T21:35:35.685Z"
+    },
+    {
+      "id": "inv-9k4p",
+      "inviteCode": "FF-INV-9K4P",
+      "teacherUserId": "33333333-3333-4333-8333-333333333333",
+      "teacherName": "Ms. Grace Achieng",
+      "schoolId": "11111111-1111-4111-8111-111111111111",
+      "schoolName": "Greenwood High School",
+      "className": "Grade 10B — Computer Studies",
+      "scopeType": "class",
+      "maxUses": 35,
+      "usesCount": 2,
+      "expiresAt": "2026-11-25T21:35:30.260Z",
+      "status": "active",
+      "createdAt": "2026-11-18T21:35:30.260Z"
+    }
+  ],
+  "teacherCopilotMessages": [
+    {
+      "id": "tchat-welcome-1",
+      "learnerUserId": "33333333-3333-4333-8333-333333333333",
+      "role": "assistant",
+      "text": "Good morning, Ms. Achieng. Teacher Copilot is grounded strictly in learners at Greenwood High School who have active teacher-sharing consent. Ask me to summarize cohort strengths or draft a differentiated class activity.",
+      "createdAt": "2026-11-18T21:35:30.260Z"
+    }
+  ],
+  "teacherCopilotProposals": [],
+  "resources": [
+    {
+      "id": "res-1",
+      "title": "Getting Started with Software Engineering",
+      "resourceType": "video",
+      "metaLabel": "Video · 12 min",
+      "description": "How analytical thinking translates into building real-world digital systems.",
+      "tag": "Software Engineering",
+      "durationMinutes": 12
+    },
+    {
+      "id": "res-2",
+      "title": "University STEM Pathways in East Africa",
+      "resourceType": "guide",
+      "metaLabel": "PDF · 15 pages",
+      "description": "Subject combinations, portfolio tips, and scholarship readiness for Grade 10–12.",
+      "tag": "Career Exploration",
+      "durationMinutes": 18
+    },
+    {
+      "id": "res-3",
+      "title": "Presenting Your Technical Projects Clearly",
+      "resourceType": "video",
+      "metaLabel": "Video · 9 min",
+      "description": "Practical communication exercises tailored to your Technical Storytelling growth area.",
+      "tag": "Growth Focus",
+      "durationMinutes": 9
+    },
+    {
+      "id": "res-4",
+      "title": "Understanding Your Psychometric Profile",
+      "resourceType": "guide",
+      "metaLabel": "Guide · 8 pages",
+      "description": "How Future Fit measures strengths, aptitudes, and learning preferences transparently.",
+      "tag": "Assessment Literacy",
+      "durationMinutes": 10
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif-1",
+      "userId": "22222222-2222-4222-8222-222222222222",
+      "category": "career",
+      "title": "New career match unlocked",
+      "body": "Software Engineering (92% alignment) matches your verified Analytical Thinking profile.",
+      "isRead": false,
+      "createdAt": "2026-11-18T21:23:51.818Z"
+    },
+    {
+      "id": "notif-2",
+      "userId": "22222222-2222-4222-8222-222222222222",
+      "category": "assessment",
+      "title": "Psychometric profile verified",
+      "body": "Version 1 of your Future Fit report was certified via Greenwood High School.",
+      "isRead": false,
+      "createdAt": "2026-11-18T21:23:51.818Z"
+    },
+    {
+      "id": "notif-3",
+      "userId": "22222222-2222-4222-8222-222222222222",
+      "category": "governance",
+      "title": "Guardian link active",
+      "body": "Samuel Kamau is verified under Kenya DPA 2019 minor protections.",
+      "isRead": true,
+      "createdAt": "2026-11-18T21:23:51.818Z"
+    }
+  ],
+  "parentMessages": [
+    {
+      "id": "pmsg-seed-1",
+      "parentUserId": "44444444-4444-4444-8444-444444444444",
+      "learnerId": "22222222-2222-4222-8222-222222222222",
+      "mentorId": "mentor-achieng",
+      "mentorName": "Ms. Grace Achieng",
+      "sender": "teacher",
+      "text": "Hello Mr. Kamau — Alex did exceptionally well on today’s Big-O algorithmic complexity sprint and showed strong problem decomposition. I recommend exploring next term’s Data Structures & Robotics elective together.",
+      "createdAt": "2026-11-27T20:19:10.469Z"
+    },
+    {
+      "id": "pmsg-seed-2",
+      "parentUserId": "44444444-4444-4444-8444-444444444444",
+      "learnerId": "22222222-2222-4222-8222-222222222222",
+      "mentorId": "mentor-mwangi",
+      "mentorName": "Mr. Daniel Mwangi",
+      "sender": "teacher",
+      "text": "Logged Term 2 Mathematics Core feedback: Alex scored 88% on Algebra & Functions and is ready for introductory discrete math enrichment.",
+      "createdAt": "2026-11-27T20:19:10.469Z"
+    },
+    {
+      "id": "pmsg-27891778",
+      "parentUserId": "44444444-4444-4444-8444-444444444444",
+      "learnerId": "22222222-2222-4222-8222-222222222222",
+      "mentorId": "mentor-achieng",
+      "mentorName": "Ms. Grace Achieng",
+      "sender": "parent",
+      "text": "Thank you for the Term 2 update!",
+      "createdAt": "2026-11-27T20:19:15.453Z"
+    }
+  ],
+  "parentConferences": [
+    {
+      "id": "conf-c9321733",
+      "parentUserId": "44444444-4444-4444-8444-444444444444",
+      "learnerId": "22222222-2222-4222-8222-222222222222",
+      "mentorName": "Ms. Grace Achieng",
+      "conferenceType": "joint_multi_teacher",
+      "slotLabel": "Thursday · 3:30 PM EAT (25 min)",
+      "topic": "Term 2 STEM Electives",
+      "status": "confirmed",
+      "createdAt": "2026-11-27T20:19:15.460Z"
+    }
+  ],
+  "parentCopilotMessages": [
+    {
+      "id": "pcopilot-seed-1",
+      "parentUserId": "44444444-4444-4444-8444-444444444444",
+      "learnerId": "22222222-2222-4222-8222-222222222222",
+      "role": "assistant",
+      "text": "Good day, Samuel! Alex is pacing well on the Software Engineering & STEM track. Ask me for tonight’s dinner conversation prompts, low-stress encouragement tips for Hash Maps & Memory Allocation, or guidance on Term 2 CBC subject alignment.",
+      "createdAt": "2026-11-27T20:19:10.469Z"
+    }
+  ],
+  "signedGuardianEvents": {
+    "44444444-4444-4444-8444-444444444444:stem_hackathon_2026": "2026-11-27T20:19:15.466Z"
+  },
+  "auditLogs": [
+    {
+      "actorUserId": "44444444-4444-4444-8444-444444444444",
+      "actorRole": "parent",
+      "action": "guardian_event_signed_stem_hackathon_2026",
+      "targetTable": "guardian_event_consents",
+      "targetId": "stem_hackathon_2026",
+      "decision": "allow",
+      "reason": "Guardian Samuel Kamau signed: Regional STEM Hackathon Consent.",
+      "id": 8,
+      "occurredAt": "2026-11-27T20:19:15.466Z"
+    },
+    {
+      "actorUserId": "44444444-4444-4444-8444-444444444444",
+      "actorRole": "parent",
+      "action": "parent_conference_booked",
+      "targetTable": "school_nexus_conferences",
+      "targetId": "conf-c9321733",
+      "decision": "allow",
+      "reason": "Booked joint_multi_teacher with Ms. Grace Achieng (Thursday · 3:30 PM EAT (25 min)).",
+      "id": 7,
+      "occurredAt": "2026-11-27T20:19:15.460Z"
+    },
+    {
+      "actorUserId": "44444444-4444-4444-8444-444444444444",
+      "actorRole": "parent",
+      "action": "parent_educator_message_sent",
+      "targetTable": "school_nexus_messages",
+      "targetId": "pmsg-27891778",
+      "decision": "recorded",
+      "reason": "Encrypted School Nexus message sent to Ms. Grace Achieng.",
+      "id": 6,
+      "occurredAt": "2026-11-27T20:19:15.453Z"
+    },
+    {
+      "actorUserId": "22222222-2222-4222-8222-222222222222",
+      "actorRole": "learner",
+      "action": "learner_career_calibration_updated",
+      "targetTable": "users",
+      "targetId": "22222222-2222-4222-8222-222222222222",
+      "decision": "recorded",
+      "reason": "Calibrated track=technology_software, pace=balanced.",
+      "id": 5,
+      "occurredAt": "2026-11-27T20:05:34.703Z"
+    },
+    {
+      "actorUserId": "33333333-3333-4333-8333-333333333333",
+      "actorRole": "teacher",
+      "action": "teacher_invitation_revoked",
+      "targetTable": "invitations",
+      "targetId": "inv-fff81a86",
+      "decision": "recorded",
+      "reason": "Revoked invitation FF-INV-5C74.",
+      "id": 4,
+      "occurredAt": "2026-11-18T21:35:35.692Z"
+    },
+    {
+      "actorUserId": "33333333-3333-4333-8333-333333333333",
+      "actorRole": "teacher",
+      "action": "teacher_invitation_created",
+      "targetTable": "invitations",
+      "targetId": "inv-fff81a86",
+      "decision": "allow",
+      "reason": "Generated scoped invite FF-INV-5C74 for Grade 10 Physics (max 30, 7d).",
+      "id": 3,
+      "occurredAt": "2026-11-18T21:35:35.685Z"
+    },
+    {
+      "actorUserId": "22222222-2222-4222-8222-222222222222",
+      "actorRole": "learner",
+      "action": "assessment_update_blocked",
+      "targetTable": "assessment_records",
+      "targetId": "99999999-9999-4999-8999-999999999901",
+      "decision": "deny",
+      "reason": "Psychometric assessment records are immutable; UPDATE is strictly forbidden.",
+      "id": 2,
+      "occurredAt": "2026-11-18T21:23:56.952Z"
+    },
+    {
+      "id": 1,
+      "actorUserId": "22222222-2222-4222-8222-222222222222",
+      "actorRole": "learner",
+      "action": "assessment_record_certified_v1",
+      "targetTable": "assessment_records",
+      "targetId": "99999999-9999-4999-8999-999999999901",
+      "decision": "recorded",
+      "reason": "Initial synthetic cohort baseline verified via Future Fit Assessment Connector.",
+      "occurredAt": "2026-11-18T21:23:51.818Z"
+    }
+  ],
+  "nextAuditId": 9
+}

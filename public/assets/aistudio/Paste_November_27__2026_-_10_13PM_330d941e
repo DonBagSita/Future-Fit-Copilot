@@ -1,0 +1,537 @@
+<!-- Parent Dashboard - Future Fit Parent Compass -->
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "accent-emerald": "#22C55E", "accent-magenta": "#D946EF", "on-tertiary-fixed-variant": "#004e5c", "surface-container": "#1a1e34", "on-primary-fixed": "#25005a", "accent-mint": "#34D399", "primary-fixed-dim": "#d2bbff", "on-tertiary-container": "#b7efff", "surface": "#0d1227", "text-tertiary": "#94A3B8", "on-secondary-container": "#e6ecff", "surface-dim": "#0d1227", "surface-variant": "#2f344a", "canvas-indigo": "#111A42", "glass-border-focus": "rgba(6, 182, 212, 0.65)", "tertiary-fixed": "#acedff", "glass-border": "rgba(120, 150, 255, 0.28)", "surface-container-highest": "#2f344a", "surface-bright": "#33384f", "text-primary": "#FFFFFF", "secondary-fixed": "#d8e2ff", "on-tertiary-fixed": "#001f26", "primary": "#d2bbff", "on-primary-container": "#ede0ff", "glass-surface": "rgba(19, 28, 64, 0.72)", "inverse-primary": "#732ee4", "background": "#0d1227", "secondary-container": "#0566d9", "inverse-on-surface": "#2a2f46", "on-primary": "#3f008e", "surface-container-low": "#151a30", "inverse-surface": "#dde1ff", "on-secondary": "#002e6a", "on-background": "#dde1ff", "surface-tint": "#d2bbff", "on-tertiary": "#003640", "surface-container-lowest": "#080d22", "on-secondary-fixed-variant": "#004395", "on-surface-variant": "#ccc3d8", "on-secondary-fixed": "#001a42", "canvas-dark": "#090E23", "tertiary-fixed-dim": "#4cd7f6", "surface-container-high": "#24293f", "error": "#ffb4ab", "text-secondary": "#CBD5E1", "secondary-fixed-dim": "#adc6ff", "secondary": "#adc6ff", "primary-fixed": "#eaddff", "on-error-container": "#ffdad6", "error-container": "#93000a", "on-primary-fixed-variant": "#5a00c6", "tertiary-container": "#007184", "on-error": "#690005", "primary-container": "#7c3aed", "outline": "#958da1", "outline-variant": "#4a4455", "on-surface": "#dde1ff", "accent-amber": "#FBBF24", "tertiary": "#4cd7f6" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-xs": "0.25rem", "space-xl": "1.75rem", "space-md": "1rem", "space-sm": "0.5rem", "space-lg": "1.25rem", "gutter": "0.75rem", "margin": "1.25rem" }, fontFamily: { "label-sm": ["Plus Jakarta Sans"], "headline-xl": ["Plus Jakarta Sans"], "title-md": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "headline-xl-mobile": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"] }, fontSize: { "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700" }], "headline-xl": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "title-md": ["15px", { "lineHeight": "22px", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "headline-sm": ["17px", { "lineHeight": "24px", "fontWeight": "600" }], "headline-md": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "headline-xl-mobile": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }] } } } };</script><style>@layer base{html,body{width:100vw;margin:0;padding:0;background-color:#0d1227;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style></head><body class="bg-surface font-body-md text-on-surface antialiased flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/80 backdrop-blur-xl shadow-[0_1px_12px_rgba(0,0,0,0.35)]"><div class="h-16 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0 flex-1"><div class="relative flex items-center justify-center w-10 h-10 rounded-full bg-surface-container p-0.5"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrAfzzJgBv2TdPRaShI6ruPr_l7WjYgOep1N39vPPh1Z0PKGIdHvMVlp15f_pCMjU4haZvYN2HF1x6asQgsH_bF8uFkrhkz0Muru7Bz6u198meV-CL480AADI2gzL6osouw-JpBu9Hw46LJcoWZEfqCZK2RZ8l3l2hZZk-LeCq1wiM4eYLKpaj8jx5yfpu89d9hdLebevRxqJdoW-VCY1mrdMBR6gayvAqNclEYJ9Aez6f2jfcN9V24nbUo"/><div class="absolute -bottom-0.5 -right-0.5 w-3 h-3 rounded-full bg-accent-emerald"></div></div><div class="flex flex-col min-w-0"><div class="flex items-center gap-1"><span class="font-headline-sm text-headline-sm text-text-primary tracking-tight truncate">Parent Compass</span></div><button class="flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container text-left w-fit max-w-[170px]"><span class="font-label-sm text-label-sm text-tertiary truncate">Alex Smith • Gr 10</span><span class="material-symbols-outlined text-[13px] text-tertiary">expand_more</span></button></div></div><div class="flex items-center gap-1.5 shrink-0"><button class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-text-primary hover:bg-surface-container active:scale-95 transition-all relative"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-accent-amber"></span></button><div class="w-11 h-11 flex items-center justify-center rounded-full text-text-primary"><span class="font-label-md text-label-md px-2 py-1 rounded-full bg-surface-container text-secondary font-bold">PA</span></div></div></div></header><main class="flex flex-col relative w-full pt-16 pb-28 bg-surface"><div class="flex flex-col w-full px-margin space-y-space-lg">
+<!-- Top Greeting & Verified Student Selector -->
+<div class="flex flex-col gap-1 pt-1">
+<div class="flex items-center justify-between">
+<span class="font-headline-xl-mobile text-headline-xl-mobile text-text-primary tracking-tight">Good morning, Sarah ✨</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-accent-mint font-label-sm text-label-sm flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[12px]" style="font-variation-settings: 'FILL' 1;">verified</span> Sync Active
+      </span>
+</div>
+<!-- Student Pill Card -->
+<div class="flex items-center justify-between p-space-sm rounded-xl bg-surface-container/70 backdrop-blur-xl shadow-[0_4px_20px_rgba(0,0,0,0.35)] mt-1">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-8 h-8 rounded-full bg-primary-container/30 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary text-[18px]">school</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5 flex-wrap">
+<span class="font-title-md text-title-md text-text-primary truncate">Alex Smith</span>
+<span class="text-text-tertiary text-body-sm">• Gr 10 • Greenwood High</span>
+</div>
+<span class="font-label-sm text-label-sm text-accent-emerald flex items-center gap-0.5 truncate">
+            UPI: FF-UPI-9304-2026
+            <span class="material-symbols-outlined text-[13px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-text-tertiary ml-0.5">Ministry Verified</span>
+</span>
+</div>
+</div>
+<button class="w-7 h-7 rounded-full bg-surface-variant flex items-center justify-center text-text-secondary active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[18px]">swap_horiz</span>
+</button>
+</div>
+</div>
+<!-- Overall Pathway Alignment Bento Card -->
+<div class="relative overflow-hidden rounded-xl bg-glass-surface p-space-md shadow-[0_8px_32px_rgba(0,0,0,0.4)]">
+<!-- Aurora background glow accent -->
+<div class="absolute -right-12 -top-12 w-40 h-40 rounded-full bg-primary-container/20 blur-3xl pointer-events-none"></div>
+<div class="absolute -left-10 -bottom-10 w-36 h-36 rounded-full bg-secondary-container/20 blur-3xl pointer-events-none"></div>
+<div class="relative flex flex-col gap-space-sm">
+<div class="flex items-start justify-between gap-2">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-tertiary-fixed tracking-wider uppercase">Active Career Pathway</span>
+<h2 class="font-headline-sm text-headline-sm text-text-primary">Software Engineering &amp; STEM</h2>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-highest text-accent-mint font-label-sm text-label-sm flex items-center gap-1 shrink-0">
+<span class="material-symbols-outlined text-[13px]" style="font-variation-settings: 'FILL' 1;">workspace_premium</span> CBC Aligned
+        </span>
+</div>
+<!-- Alignment Metrics Row -->
+<div class="flex items-center justify-between pt-1">
+<div class="flex items-center gap-space-md">
+<!-- Circular SVG Progress Ring (75%) -->
+<div class="relative w-14 h-14 flex items-center justify-center shrink-0">
+<svg class="w-14 h-14 -rotate-90" viewbox="0 0 48 48">
+<circle cx="24" cy="24" fill="none" r="20" stroke="rgba(120, 150, 255, 0.15)" stroke-width="4.5"></circle>
+<circle cx="24" cy="24" fill="none" r="20" stroke="url(#stem-grad)" stroke-dasharray="125.66" stroke-dashoffset="31.41" stroke-linecap="round" stroke-width="4.5"></circle>
+<defs>
+<lineargradient id="stem-grad" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#4CD7F6"></stop>
+<stop offset="100%" stop-color="#22C55E"></stop>
+</lineargradient>
+</defs>
+</svg>
+<div class="absolute flex flex-col items-center justify-center">
+<span class="font-headline-sm text-headline-sm text-text-primary leading-none">75%</span>
+</div>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-accent-emerald animate-pulse"></span>
+<span class="font-title-md text-title-md text-text-primary font-semibold">On Track &amp; Pacing Well</span>
+</div>
+<span class="font-body-sm text-body-sm text-text-secondary">Predicted milestone completion: 14 days</span>
+</div>
+</div>
+<button class="px-3 py-1.5 rounded-full bg-surface-container-high text-primary font-label-md text-label-md flex items-center gap-1 shrink-0 active:scale-95 transition-all">
+          Details <span class="material-symbols-outlined text-[14px]">chevron_right</span>
+</button>
+</div>
+<!-- Quick progress bar breakdown -->
+<div class="w-full bg-surface-container-highest rounded-full h-1.5 mt-1 overflow-hidden">
+<div class="bg-gradient-to-r from-tertiary-container via-primary-container to-accent-emerald h-1.5 rounded-full" style="width: 75%"></div>
+</div>
+</div>
+</div>
+<!-- Core Feature 1: Parent AI Buddy Spotlight -->
+<div class="relative overflow-hidden rounded-xl bg-gradient-to-br from-surface-container-high via-surface-container to-canvas-indigo p-space-md shadow-[0_12px_36px_rgba(0,0,0,0.45)]">
+<!-- Visual background accent -->
+<div class="absolute right-0 top-0 w-32 h-32 bg-primary/10 rounded-full blur-2xl pointer-events-none"></div>
+<div class="relative flex flex-col space-y-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-9 h-9 rounded-full bg-gradient-to-tr from-primary-container to-secondary-container flex items-center justify-center shadow-[0_0_12px_rgba(124,58,237,0.6)]">
+<span class="material-symbols-outlined text-text-primary text-[20px]">smart_toy</span>
+</div>
+<div class="flex flex-col">
+<span class="font-title-md text-title-md text-text-primary">Parent AI Copilot</span>
+<span class="font-label-sm text-label-sm text-tertiary">Real-time daily sync</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-primary-container/20 text-primary-fixed font-label-sm text-label-sm">
+          Today's Intel
+        </span>
+</div>
+<!-- Briefing Body -->
+<div class="p-space-sm rounded-lg bg-surface-container-lowest/60 text-text-secondary font-body-md text-body-md space-y-1">
+<p>
+<span class="text-text-primary font-semibold">Alex aced Unit 1</span> with a <span class="text-accent-emerald font-semibold">100% quiz score</span> in Big-O Algorithmic Logic! 
+        </p>
+<p class="text-text-tertiary font-body-sm text-body-sm">
+          Advancing to <span class="text-text-secondary font-medium">Hash Maps &amp; Memory Allocation</span> this afternoon. Learners often experience slight cognitive friction here—keep encouragement warm and informal tonight.
+        </p>
+</div>
+<!-- Actionable Button -->
+<button class="w-full py-2.5 px-space-md rounded-full bg-gradient-to-r from-primary-container to-secondary-container text-text-primary font-label-lg text-label-lg flex items-center justify-center gap-2 shadow-[0_4px_16px_rgba(124,58,237,0.45)] active:scale-[0.98] transition-transform">
+<span>Ask Copilot how to support tonight</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Core Feature 2: 1-on-1 Dinner & Car Ride Conversation Starters -->
+<div class="flex flex-col space-y-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-accent-amber text-[20px]">forum</span>
+<h3 class="font-headline-sm text-headline-sm text-text-primary">Dinner &amp; Car Ride Prompts</h3>
+</div>
+<span class="font-label-sm text-label-sm text-text-tertiary">Tap to expand</span>
+</div>
+<!-- Interactive Expandable Question 1 -->
+<details class="group rounded-xl bg-surface-container p-space-md transition-all">
+<summary class="flex items-start justify-between cursor-pointer list-none gap-2">
+<div class="flex items-start gap-2.5">
+<span class="w-6 h-6 rounded-full bg-secondary-container/40 text-secondary-fixed flex items-center justify-center font-label-sm text-label-sm shrink-0 mt-0.5">1</span>
+<span class="font-title-md text-title-md text-text-primary group-open:text-primary transition-colors">
+            "Alex, how do apps like Spotify or TikTok find your favourite tracks so instantly?"
+          </span>
+</div>
+<span class="material-symbols-outlined text-text-tertiary group-open:rotate-180 transition-transform text-[20px] shrink-0">expand_more</span>
+</summary>
+<div class="mt-space-sm pt-space-sm text-body-sm text-body-sm text-text-secondary pl-8 flex flex-col gap-1.5">
+<p class="text-text-tertiary">
+<strong class="text-text-secondary">Parent Context:</strong> Alex studied algorithmic search trees today. Framing it through real entertainment feeds bridges dry theory with their everyday passions.
+        </p>
+<div class="flex items-center gap-1.5 text-accent-mint font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">psychology</span> Connects directly to Unit 1 Big-O mastery
+        </div>
+</div>
+</details>
+<!-- Interactive Expandable Question 2 -->
+<details class="group rounded-xl bg-surface-container p-space-md transition-all">
+<summary class="flex items-start justify-between cursor-pointer list-none gap-2">
+<div class="flex items-start gap-2.5">
+<span class="w-6 h-6 rounded-full bg-secondary-container/40 text-secondary-fixed flex items-center justify-center font-label-sm text-label-sm shrink-0 mt-0.5">2</span>
+<span class="font-title-md text-title-md text-text-primary group-open:text-primary transition-colors">
+            "Did Buddy AI show you how game developers use Hash Tables for character inventories?"
+          </span>
+</div>
+<span class="material-symbols-outlined text-text-tertiary group-open:rotate-180 transition-transform text-[20px] shrink-0">expand_more</span>
+</summary>
+<div class="mt-space-sm pt-space-sm text-body-sm text-body-sm text-text-secondary pl-8 flex flex-col gap-1.5">
+<p class="text-text-tertiary">
+<strong class="text-text-secondary">Parent Context:</strong> Games store equipment and potions in key-value pairs. Alex loves gaming, so this unlocks high engagement!
+        </p>
+</div>
+</details>
+<!-- Recommended Joint Family Micro-Sprint -->
+<div class="p-space-md rounded-xl bg-gradient-to-r from-surface-container-high to-surface-container flex items-start gap-space-sm shadow-sm">
+<div class="w-10 h-10 rounded-full bg-accent-amber/20 text-accent-amber flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]">extension</span>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center justify-between gap-1">
+<span class="font-title-md text-title-md text-text-primary truncate">Weekend Tech Sprint (15 min)</span>
+<span class="px-2 py-0.5 rounded-full bg-accent-amber/20 text-accent-amber font-label-sm text-label-sm shrink-0 font-bold">+15 Family XP</span>
+</div>
+<p class="font-body-sm text-body-sm text-text-secondary mt-0.5">
+          Unplugged Kitchen Sorting: Organize spices by index label to demonstrate Hash Bucket collisions!
+        </p>
+</div>
+</div>
+</div>
+<!-- Core Feature 3: Verified Subject & Career Track Status -->
+<div class="flex flex-col space-y-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary text-[20px]">schema</span>
+<h3 class="font-headline-sm text-headline-sm text-text-primary">Track Subject Synergy</h3>
+</div>
+<span class="font-label-sm text-label-sm text-accent-emerald flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-accent-emerald"></span> Term 2 Certified
+      </span>
+</div>
+<!-- Subject Cards Container -->
+<div class="grid grid-cols-1 gap-space-sm">
+<!-- Subject 1 -->
+<div class="p-space-sm rounded-xl bg-surface-container flex items-center justify-between">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-9 h-9 rounded-lg bg-surface-container-high flex items-center justify-center text-tertiary shrink-0">
+<span class="material-symbols-outlined text-[20px]">code</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-md text-title-md text-text-primary truncate">Computer Studies &amp; Code</span>
+<span class="font-body-sm text-body-sm text-accent-mint flex items-center gap-1">
+              Teacher Certified • Unit 1 Complete
+            </span>
+</div>
+</div>
+<div class="flex items-center gap-2 shrink-0">
+<span class="font-headline-sm text-headline-sm text-text-primary">94%</span>
+<span class="px-2 py-0.5 rounded-full bg-accent-emerald/15 text-accent-mint font-label-sm text-label-sm">High Distinction</span>
+</div>
+</div>
+<!-- Subject 2 -->
+<div class="p-space-sm rounded-xl bg-surface-container flex items-center justify-between">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-9 h-9 rounded-lg bg-surface-container-high flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[20px]">functions</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-md text-title-md text-text-primary truncate">Mathematics Core (Advanced)</span>
+<span class="font-body-sm text-body-sm text-text-tertiary">Review Calculus foundation</span>
+</div>
+</div>
+<div class="flex items-center gap-2 shrink-0">
+<span class="font-headline-sm text-headline-sm text-text-primary">88%</span>
+<span class="px-2 py-0.5 rounded-full bg-secondary-container/20 text-secondary-fixed font-label-sm text-label-sm">Strong</span>
+</div>
+</div>
+<!-- Subject 3 -->
+<div class="p-space-sm rounded-xl bg-surface-container flex items-center justify-between">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-9 h-9 rounded-lg bg-surface-container-high flex items-center justify-center text-accent-amber shrink-0">
+<span class="material-symbols-outlined text-[20px]">electric_bolt</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-md text-title-md text-text-primary truncate">Physics &amp; Digital Logic</span>
+<span class="font-body-sm text-body-sm text-text-tertiary">Steady pacing</span>
+</div>
+</div>
+<div class="flex items-center gap-2 shrink-0">
+<span class="font-headline-sm text-headline-sm text-text-primary">85%</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-highest text-tertiary font-label-sm text-label-sm">On Track</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Core Feature 4: Teacher-Approved AI Insights & Official Endorsement -->
+<div class="p-space-md rounded-xl bg-surface-container/90 relative overflow-hidden">
+<!-- Verified Ribbon Accent -->
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-accent-emerald/20 text-accent-emerald flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">approval</span>
+</div>
+<div class="flex flex-col">
+<span class="font-title-md text-title-md text-text-primary">Teacher Verified Endorsement</span>
+<span class="font-body-sm text-body-sm text-text-tertiary">Mr. Mwangi • Head of STEM &amp; Class Advisor</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-accent-emerald/20 text-accent-mint font-label-sm text-label-sm">
+        Signed Off
+      </span>
+</div>
+<!-- Quote Block with subtle visual card -->
+<div class="p-space-sm rounded-lg bg-surface-container-lowest/50 text-text-secondary font-body-md text-body-md relative">
+<span class="material-symbols-outlined text-text-tertiary/30 text-[32px] absolute -top-1 right-2">format_quote</span>
+<p class="pr-6">
+        "Alex shows exceptional natural aptitude for spatial problem decomposition. I strongly recommend Alex enrolls in next term's <strong class="text-text-primary">Data Structures &amp; Robotics Elective</strong>."
+      </p>
+<div class="mt-2 pt-2 flex items-center justify-between text-body-sm text-body-sm text-text-tertiary">
+<span>Recorded during STEM Cluster Review</span>
+<span class="text-accent-mint font-medium">Yesterday at 15:40</span>
+</div>
+</div>
+</div>
+<!-- Bottom CTA / Quick Link to Teacher Hub -->
+<div class="p-space-md rounded-xl bg-gradient-to-r from-surface-container-high via-surface-container to-surface-container-high flex flex-col gap-space-sm shadow-[0_8px_24px_rgba(0,0,0,0.3)]">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[22px]">contact_support</span>
+<span class="font-title-md text-title-md text-text-primary">Direct Educator Connect</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-accent-emerald/20 text-accent-mint font-label-sm text-label-sm">
+        3 Educators Online
+      </span>
+</div>
+<p class="font-body-sm text-body-sm text-text-secondary">
+      Have a quick question about Alex's upcoming Term 2 elective selections or calculus prep?
+    </p>
+<!-- Quick Message Action Pills -->
+<div class="grid grid-cols-2 gap-space-sm pt-1">
+<button class="py-2 px-3 rounded-full bg-surface-container-highest text-text-primary font-label-md text-label-md flex items-center justify-center gap-1.5 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[16px] text-tertiary">chat</span>
+<span class="truncate">Mr. Mwangi (STEM)</span>
+</button>
+<button class="py-2 px-3 rounded-full bg-surface-container-highest text-text-primary font-label-md text-label-md flex items-center justify-center gap-1.5 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[16px] text-primary">chat</span>
+<span class="truncate">Mrs. Omondi (Maths)</span>
+</button>
+</div>
+</div>
+</div></main><nav class="fixed bottom-0 w-full z-50 pb-safe px-margin pointer-events-none" data-active-classes="text-tertiary"><div class="mb-3 pointer-events-auto h-16 rounded-full bg-glass-surface backdrop-blur-2xl shadow-[0_8px_32px_rgba(0,0,0,0.5),0_0_1px_rgba(120,150,255,0.35)] flex items-center justify-between px-2"><a aria-current="page" class="flex flex-col items-center justify-center w-14 h-12 transition-all text-tertiary" data-path="parent-dashboard" href="#"><span class="material-symbols-outlined text-[22px]">home</span><span class="font-label-sm text-label-sm">Home</span></a><a class="flex flex-col items-center justify-center w-14 h-12 text-on-surface-variant hover:text-on-surface transition-all" data-path="children-progress" href="#"><span class="material-symbols-outlined text-[22px]">groups</span><span class="font-label-sm text-label-sm">Progress</span></a><div class="relative -top-5 flex items-center justify-center"><a class="w-14 h-14 rounded-full bg-gradient-to-tr from-primary-container to-secondary-container flex items-center justify-center shadow-[0_8px_24px_rgba(124,58,237,0.5),0_0_14px_rgba(59,130,246,0.45)] text-text-primary active:scale-95 transition-all" data-path="insights-ai" href="#"><span class="material-symbols-outlined text-[26px]">auto_awesome</span></a></div><a class="flex flex-col items-center justify-center w-14 h-12 text-on-surface-variant hover:text-on-surface transition-all" data-path="parent-teacher-connect" href="#"><span class="material-symbols-outlined text-[22px]">forum</span><span class="font-label-sm text-label-sm">Teachers</span></a><a class="flex flex-col items-center justify-center w-14 h-12 text-on-surface-variant hover:text-on-surface transition-all" data-path="parent-profile" href="#"><span class="material-symbols-outlined text-[22px]">manage_accounts</span><span class="font-label-sm text-label-sm">Profile</span></a></div></nav></body></html>
+
+<!-- Teacher Support & Communications - Parent Compass -->
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "accent-emerald": "#22C55E", "accent-magenta": "#D946EF", "on-tertiary-fixed-variant": "#004e5c", "surface-container": "#1a1e34", "on-primary-fixed": "#25005a", "accent-mint": "#34D399", "primary-fixed-dim": "#d2bbff", "on-tertiary-container": "#b7efff", "surface": "#0d1227", "text-tertiary": "#94A3B8", "on-secondary-container": "#e6ecff", "surface-dim": "#0d1227", "surface-variant": "#2f344a", "canvas-indigo": "#111A42", "glass-border-focus": "rgba(6, 182, 212, 0.65)", "tertiary-fixed": "#acedff", "glass-border": "rgba(120, 150, 255, 0.28)", "surface-container-highest": "#2f344a", "surface-bright": "#33384f", "text-primary": "#FFFFFF", "secondary-fixed": "#d8e2ff", "on-tertiary-fixed": "#001f26", "primary": "#d2bbff", "on-primary-container": "#ede0ff", "glass-surface": "rgba(19, 28, 64, 0.72)", "inverse-primary": "#732ee4", "background": "#0d1227", "secondary-container": "#0566d9", "inverse-on-surface": "#2a2f46", "on-primary": "#3f008e", "surface-container-low": "#151a30", "inverse-surface": "#dde1ff", "on-secondary": "#002e6a", "on-background": "#dde1ff", "surface-tint": "#d2bbff", "on-tertiary": "#003640", "surface-container-lowest": "#080d22", "on-secondary-fixed-variant": "#004395", "on-surface-variant": "#ccc3d8", "on-secondary-fixed": "#001a42", "canvas-dark": "#090E23", "tertiary-fixed-dim": "#4cd7f6", "surface-container-high": "#24293f", "error": "#ffb4ab", "text-secondary": "#CBD5E1", "secondary-fixed-dim": "#adc6ff", "secondary": "#adc6ff", "primary-fixed": "#eaddff", "on-error-container": "#ffdad6", "error-container": "#93000a", "on-primary-fixed-variant": "#5a00c6", "tertiary-container": "#007184", "on-error": "#690005", "primary-container": "#7c3aed", "outline": "#958da1", "outline-variant": "#4a4455", "on-surface": "#dde1ff", "accent-amber": "#FBBF24", "tertiary": "#4cd7f6" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-xs": "0.25rem", "space-xl": "1.75rem", "space-md": "1rem", "space-sm": "0.5rem", "space-lg": "1.25rem", "gutter": "0.75rem", "margin": "1.25rem" }, fontFamily: { "label-sm": ["Plus Jakarta Sans"], "headline-xl": ["Plus Jakarta Sans"], "title-md": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "headline-xl-mobile": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"] }, fontSize: { "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700" }], "headline-xl": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "title-md": ["15px", { "lineHeight": "22px", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "headline-sm": ["17px", { "lineHeight": "24px", "fontWeight": "600" }], "headline-md": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "headline-xl-mobile": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }] } } } };</script><style>@layer base{html,body{width:100vw;margin:0;padding:0;background-color:#0d1227;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style></head><body class="bg-surface font-body-md text-on-surface antialiased flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/80 backdrop-blur-xl shadow-[0_1px_12px_rgba(0,0,0,0.35)]"><div class="h-16 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0 flex-1"><div class="relative flex items-center justify-center w-10 h-10 rounded-full bg-surface-container p-0.5"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrAfzzJgBv2TdPRaShI6ruPr_l7WjYgOep1N39vPPh1Z0PKGIdHvMVlp15f_pCMjU4haZvYN2HF1x6asQgsH_bF8uFkrhkz0Muru7Bz6u198meV-CL480AADI2gzL6osouw-JpBu9Hw46LJcoWZEfqCZK2RZ8l3l2hZZk-LeCq1wiM4eYLKpaj8jx5yfpu89d9hdLebevRxqJdoW-VCY1mrdMBR6gayvAqNclEYJ9Aez6f2jfcN9V24nbUo"/><div class="absolute -bottom-0.5 -right-0.5 w-3 h-3 rounded-full bg-accent-emerald"></div></div><div class="flex flex-col min-w-0"><div class="flex items-center gap-1"><span class="font-headline-sm text-headline-sm text-text-primary tracking-tight truncate">Parent Compass</span></div><button class="flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container text-left w-fit max-w-[170px]"><span class="font-label-sm text-label-sm text-tertiary truncate">Alex Smith • Gr 10</span><span class="material-symbols-outlined text-[13px] text-tertiary">expand_more</span></button></div></div><div class="flex items-center gap-1.5 shrink-0"><button class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-text-primary hover:bg-surface-container active:scale-95 transition-all relative"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-accent-amber"></span></button><div class="w-11 h-11 flex items-center justify-center rounded-full text-text-primary"><span class="font-label-md text-label-md px-2 py-1 rounded-full bg-surface-container text-secondary font-bold">PA</span></div></div></div></header><main class="flex flex-col relative w-full pt-16 pb-28 bg-surface"><div class="flex flex-col w-full px-margin space-y-space-lg">
+<!-- Ambient Glow Canvas Graphic -->
+<div class="relative w-full overflow-hidden rounded-2xl bg-surface-container-low p-space-md shadow-[0_12px_32px_rgba(0,0,0,0.45)]">
+<div class="absolute -right-12 -top-12 w-44 h-44 rounded-full bg-primary-container/25 blur-3xl pointer-events-none"></div>
+<div class="absolute -left-12 -bottom-10 w-40 h-40 rounded-full bg-secondary-container/20 blur-3xl pointer-events-none"></div>
+<div class="relative z-10 flex flex-col space-y-space-xs">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-primary-container/40 text-primary">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+</span>
+<span class="font-label-sm text-label-sm text-tertiary tracking-wider uppercase">Direct School Portal</span>
+</div>
+<div class="flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-accent-emerald/15">
+<span class="w-1.5 h-1.5 rounded-full bg-accent-emerald animate-pulse"></span>
+<span class="font-label-sm text-label-sm text-accent-mint">School Open</span>
+</div>
+</div>
+<h1 class="font-headline-xl-mobile text-headline-xl-mobile text-text-primary mt-1">Teacher Connect &amp; Support</h1>
+<p class="font-body-md text-body-md text-text-secondary">Direct school-verified lines for Alex Smith (Grade 10-Alpha)</p>
+<!-- Office Hours & Urgent Strip -->
+<div class="mt-2 flex items-start gap-2.5 p-space-sm rounded-xl bg-surface-container/70">
+<span class="material-symbols-outlined text-accent-amber text-[18px] shrink-0 mt-0.5">notification_important</span>
+<div class="flex-1 min-w-0">
+<p class="font-label-sm text-label-sm text-text-secondary">
+<span class="text-accent-amber font-semibold">Hours:</span> 8:00 AM – 4:30 PM EAT • Urgent queries routed to Dean of Students
+          </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Role Directory Section -->
+<div class="flex flex-col space-y-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">badge</span>
+<h2 class="font-headline-sm text-headline-sm text-text-primary">Faculty Mentors</h2>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary">4 Assigned Roles</span>
+</div>
+<!-- 1. Class Teacher (Primary Guardian Contact) -->
+<div class="relative overflow-hidden rounded-2xl bg-surface-container-high/80 p-space-md shadow-[0_8px_24px_rgba(0,0,0,0.35)] transition-all">
+<div class="flex items-start gap-space-sm">
+<div class="relative shrink-0">
+<img class="w-13 h-13 w-[52px] h-[52px] rounded-2xl object-cover bg-surface-container" data-alt="Warm portrait of male African educator in his late 30s wearing a modern navy collar shirt and glasses, smiling encouragingly in a bright science lab background, cinematic cyber-glow lighting, soft purple and blue ambient glow, highly detailed, photorealistic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCojbKYdnPClCWKri24_Aj9PloOcYkzb0E_wes4j24je-MG41LtvVrpEVhsFjtc0IjMcSMyN6pQuS8n-NYVXXzQRDLVrwfbTjFqMgff0EE1IG9NCkpEg3ZKJqL0y_UUt5jnRI67pNQev5LOnnj9-ILmElXN97146-Dd6G1fS36AP6WG7S5pEkAzwgHeL8R_saTeZDOZ1gmaJDnwrwUF0Mjy22SyS3vCi95zXK_elkI"/>
+<span class="absolute -top-1 -right-1 flex h-3.5 w-3.5 items-center justify-center rounded-full bg-accent-emerald ring-2 ring-surface-container-high"></span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between gap-1">
+<span class="font-title-md text-title-md text-text-primary truncate">Mr. Daniel Mwangi</span>
+<span class="shrink-0 px-2 py-0.5 rounded-full bg-primary-container/30 text-primary font-label-sm text-label-sm">Primary Contact</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary truncate">Class Teacher (10-Alpha) &amp; STEM Lead</p>
+<div class="flex items-center gap-1.5 mt-1 text-accent-mint font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-accent-emerald"></span>
+<span>Online • Office Hours: 2:00 PM – 4:00 PM</span>
+</div>
+</div>
+</div>
+<!-- CBC Tags -->
+<div class="mt-3 flex flex-wrap gap-1.5">
+<span class="px-2 py-0.5 rounded-md bg-surface-container font-label-sm text-label-sm text-text-tertiary">Attendance</span>
+<span class="px-2 py-0.5 rounded-md bg-surface-container font-label-sm text-label-sm text-text-tertiary">General Welfare</span>
+<span class="px-2 py-0.5 rounded-md bg-surface-container font-label-sm text-label-sm text-text-tertiary">Core CBC Guidance</span>
+</div>
+<!-- Action Buttons -->
+<div class="mt-space-md grid grid-cols-2 gap-space-sm">
+<button class="relative flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-full bg-gradient-to-r from-primary-container to-secondary-container text-text-primary font-label-md text-label-md shadow-[0_4px_16px_rgba(124,58,237,0.4)] active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[16px]">chat</span>
+<span>Message</span>
+<span class="ml-1 flex h-4 min-w-[16px] px-1 items-center justify-center rounded-full bg-accent-magenta text-[9px] font-bold text-white">1</span>
+</button>
+<button class="flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-full bg-surface-variant/70 hover:bg-surface-variant text-secondary font-label-md text-label-md active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[16px]">video_call</span>
+<span>Book Call</span>
+</button>
+</div>
+</div>
+<!-- 2. Subject Lead — Mathematics -->
+<div class="rounded-2xl bg-surface-container-high/60 p-space-md shadow-[0_6px_20px_rgba(0,0,0,0.3)]">
+<div class="flex items-start gap-space-sm">
+<div class="relative shrink-0">
+<img class="w-11 h-11 rounded-2xl object-cover bg-surface-container" data-alt="Professional female African math educator with braided hair wearing an elegant teal blazer, smiling warmly in a futuristic interactive classroom with neon mathematical holographic formula boards, deep ambient cyan and lavender rim light, high quality portrait." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBj_9cizdstUtN036E-FVxeRGOm6FQ9_W15JFTUbw_Zksi5TDhElBwNLvqUl5rxsUG90Mz_BKYreE0fnu0jGs0mJGS0SUQDNOPvEPI2LAV_C3zrq8FqczCqsep-iT5i6L4MYh5AAzYW_mvJTsnQiXQc0X_XTQvdv_T8ZB3NKFVC7K6ud_WZ4YPecT-colk1e24o-nhd_5Cog7e6kXdi-PDD7iXA0ZF2D8FDFyeIDHg"/>
+<span class="absolute -bottom-0.5 -right-0.5 flex h-2.5 w-2.5 rounded-full bg-accent-amber"></span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<span class="font-title-md text-title-md text-text-primary truncate">Mrs. Grace Omondi</span>
+<span class="text-tertiary font-label-sm text-label-sm">Math &amp; Logic</span>
+</div>
+<p class="font-body-sm text-body-sm text-text-secondary truncate">Senior Mathematics Specialist</p>
+</div>
+</div>
+<div class="mt-2.5 p-2.5 rounded-xl bg-surface-container/60">
+<div class="flex items-center gap-1.5 text-secondary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">edit_note</span>
+<span class="font-semibold">Recent Log:</span>
+</div>
+<p class="font-body-sm text-body-sm text-text-secondary mt-0.5">
+          "Logged feedback on Unit 1 Algebra &amp; Functions — recommended Alex explore advanced discrete math."
+        </p>
+</div>
+<div class="mt-3 flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-tertiary flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">schedule</span> Next slot: Today 3:30 PM
+        </span>
+<button class="px-3.5 py-1.5 rounded-full bg-surface-variant hover:bg-surface-bright text-text-primary font-label-md text-label-md flex items-center gap-1 active:scale-95 transition-all">
+<span>Send Message</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- 3. Career & Psychometric Pathway Counselor -->
+<div class="rounded-2xl bg-surface-container-high/60 p-space-md shadow-[0_6px_20px_rgba(0,0,0,0.3)]">
+<div class="flex items-start gap-space-sm">
+<div class="relative shrink-0">
+<img class="w-11 h-11 rounded-2xl object-cover bg-surface-container" data-alt="Distinguished female African career psychologist with short silver-streaked hair and modern glasses, sitting in an inspiring student counseling room with celestial globe charts and modern books, soft magenta atmospheric lighting, friendly expression." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCH3LJljjnKsHktGt4onRz9uZ_AYoo-AjMkk1bolJXf0sYZF_adI0aWuo7YUk-QkS16zwclc0WvoEtAd3E0ra80dp-cY_oC9194jriQS65eSaxrTTSekGnmUhbzAhSlKSR800pWE_CTlUE2ab53NXSaBZHvk6xFIzjyBcORxjJ_V1F5HFaOKf4qCBYzU8z9JYEF5q97aV1gsq71LtgI3Q5lzH2APzoolRWi5tEhGwo"/>
+<span class="absolute -bottom-0.5 -right-0.5 flex h-2.5 w-2.5 rounded-full bg-accent-emerald"></span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<span class="font-title-md text-title-md text-text-primary truncate">Dr. Faith Kimani</span>
+<span class="text-accent-magenta font-label-sm text-label-sm">Admissions</span>
+</div>
+<p class="font-body-sm text-body-sm text-text-secondary truncate">Career Guidance &amp; University Advisor</p>
+</div>
+</div>
+<div class="mt-2.5 flex items-center justify-between p-2 rounded-xl bg-surface-container/60">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary text-[18px]">psychology</span>
+<span class="font-label-sm text-label-sm text-on-surface">Available for Term 2 Subject Selection Advice</span>
+</div>
+</div>
+<div class="mt-3 flex items-center justify-end">
+<button class="w-full py-2 px-3 rounded-full bg-surface-container text-tertiary hover:text-text-primary hover:bg-surface-variant font-label-md text-label-md flex items-center justify-center gap-1.5 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[16px]">calendar_month</span>
+<span>Schedule Consultation</span>
+</button>
+</div>
+</div>
+<!-- 4. Special Role — Extra-Curricular & Hackathons -->
+<div class="relative overflow-hidden rounded-2xl bg-surface-container-high/60 p-space-md shadow-[0_6px_20px_rgba(0,0,0,0.3)]">
+<div class="flex items-start gap-space-sm">
+<div class="relative shrink-0">
+<img class="w-11 h-11 rounded-2xl object-cover bg-surface-container" data-alt="Energetic East African male mentor in early 30s holding an Arduino robotics kit in a makerspace lab with soldering stations and glowing circuit boards, wearing a branded Greenwood High tech polo shirt, dynamic ambient teal lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBO_6wkjBZXKrF7mnWQx7sbJEnpMdNtUsfg_RG0xO3hPSonYF8WkYJRdqRNQIsT80p_5KkTu3IF1RZqZWz6SZyabG2qauE-w_aAZN3_bqjyV4I4jfB66Xrm9wY3l2sxNcrcKNGqL_HnNT-G8aLvXkFKEke_4U9AQODAEM2Us-vcxJKcthN5lTQliH0b1kb7k7Fma31eBXOEs8yImpYGAo_npFWuHFaUUYsa0H_g7SU"/>
+<span class="absolute -bottom-0.5 -right-0.5 flex h-2.5 w-2.5 rounded-full bg-tertiary"></span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<span class="font-title-md text-title-md text-text-primary truncate">Coach Brian Kiprop</span>
+<span class="px-2 py-0.5 rounded-full bg-accent-amber/20 text-accent-amber font-label-sm text-label-sm">Action Needed</span>
+</div>
+<p class="font-body-sm text-body-sm text-text-secondary truncate">Robotics &amp; Coding Olympiad Lead</p>
+</div>
+</div>
+<div class="mt-2.5 p-2.5 rounded-xl bg-surface-container/80 flex items-start gap-2">
+<span class="material-symbols-outlined text-accent-amber text-[18px] shrink-0 mt-0.5">emoji_events</span>
+<p class="font-body-sm text-body-sm text-text-primary">
+          Alex invited to represent Greenwood High in regional STEM Hackathon next month.
+        </p>
+</div>
+<div class="mt-3 flex items-center gap-2">
+<button class="flex-1 py-2 px-3 rounded-full bg-primary-container text-text-primary font-label-md text-label-md flex items-center justify-center gap-1 shadow-[0_2px_12px_rgba(124,58,237,0.3)] active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[16px]">draw</span>
+<span>View &amp; Sign Consent</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Active Communications & Live Noticeboard -->
+<div class="flex flex-col space-y-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">forum</span>
+<h2 class="font-headline-sm text-headline-sm text-text-primary">Recent Messages</h2>
+</div>
+<button class="font-label-sm text-label-sm text-tertiary hover:text-text-primary">View All (5)</button>
+</div>
+<!-- Active Conversation Snippet -->
+<div class="rounded-2xl bg-surface-container-low p-space-md shadow-[0_6px_20px_rgba(0,0,0,0.3)] space-y-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2 min-w-0">
+<span class="w-2 h-2 rounded-full bg-accent-magenta"></span>
+<span class="font-title-md text-title-md text-text-primary truncate">Mr. Daniel Mwangi</span>
+</div>
+<span class="font-label-sm text-label-sm text-text-tertiary">14m ago</span>
+</div>
+<!-- Message bubble -->
+<div class="p-space-sm rounded-xl bg-surface-container-high/90">
+<p class="font-body-sm text-body-sm text-text-secondary">
+          "Hello Mrs. Smith, Alex did exceptionally well on today's algorithmic complexity sprint! Here are the notes we shared..."
+        </p>
+</div>
+<!-- Reply bar shortcut -->
+<div class="flex items-center gap-2 pt-1">
+<input class="flex-1 bg-surface-container-highest px-3.5 py-2 rounded-full text-text-primary placeholder:text-text-tertiary font-body-sm text-body-sm focus:outline-none" placeholder="Quick reply to Mr. Mwangi..." type="text"/>
+<button class="w-9 h-9 rounded-full bg-gradient-to-r from-primary-container to-secondary-container flex items-center justify-center text-text-primary active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[16px]">send</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Joint Conference Primary Action -->
+<div class="relative overflow-hidden rounded-2xl bg-gradient-to-br from-surface-container-high via-surface-container to-surface-container-low p-space-md shadow-[0_12px_36px_rgba(0,0,0,0.4)]">
+<div class="relative z-10 flex flex-col space-y-2">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary text-[22px]">diversity_3</span>
+<h3 class="font-title-md text-title-md text-text-primary">Multi-Teacher Alignment</h3>
+</div>
+<p class="font-body-sm text-body-sm text-text-secondary">
+        Sync with Alex's STEM lead, Mathematics teacher, and Pathway counselor simultaneously in a structured 25-minute digital briefing.
+      </p>
+<button class="mt-2 w-full py-3 px-4 rounded-full bg-gradient-to-r from-primary-container to-secondary-container text-text-primary font-label-lg text-label-lg flex items-center justify-center gap-2 shadow-[0_6px_24px_rgba(124,58,237,0.45)] active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[20px]">groups</span>
+<span>Request Joint Multi-Teacher Conference</span>
+</button>
+</div>
+</div>
+<!-- Kenya DPA 2019 / School Nexus Compliance Badge -->
+<div class="rounded-xl bg-surface-container-lowest/90 p-space-sm flex items-start gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[20px] shrink-0 mt-0.5">security</span>
+<p class="font-body-sm text-body-sm text-text-tertiary">
+<span class="font-semibold text-secondary">School Nexus Official Safeguard:</span> All communications encrypted, archived in school administrative log, and compliant with Kenya DPA 2019.
+    </p>
+</div>
+</div></main><nav class="fixed bottom-0 w-full z-50 pb-safe px-margin pointer-events-none" data-active-classes="text-tertiary"><div class="mb-3 pointer-events-auto h-16 rounded-full bg-glass-surface backdrop-blur-2xl shadow-[0_8px_32px_rgba(0,0,0,0.5),0_0_1px_rgba(120,150,255,0.35)] flex items-center justify-between px-2"><a class="flex flex-col items-center justify-center w-14 h-12 text-on-surface-variant hover:text-on-surface transition-all" data-path="parent-dashboard" href="#"><span class="material-symbols-outlined text-[22px]">home</span><span class="font-label-sm text-label-sm">Home</span></a><a class="flex flex-col items-center justify-center w-14 h-12 text-on-surface-variant hover:text-on-surface transition-all" data-path="children-progress" href="#"><span class="material-symbols-outlined text-[22px]">groups</span><span class="font-label-sm text-label-sm">Progress</span></a><div class="relative -top-5 flex items-center justify-center"><a class="w-14 h-14 rounded-full bg-gradient-to-tr from-primary-container to-secondary-container flex items-center justify-center shadow-[0_8px_24px_rgba(124,58,237,0.5),0_0_14px_rgba(59,130,246,0.45)] text-text-primary active:scale-95 transition-all" data-path="insights-ai" href="#"><span class="material-symbols-outlined text-[26px]">auto_awesome</span></a></div><a aria-current="page" class="flex flex-col items-center justify-center w-14 h-12 transition-all text-tertiary" data-path="parent-teacher-connect" href="#"><span class="material-symbols-outlined text-[22px]">forum</span><span class="font-label-sm text-label-sm">Teachers</span></a><a class="flex flex-col items-center justify-center w-14 h-12 text-on-surface-variant hover:text-on-surface transition-all" data-path="parent-profile" href="#"><span class="material-symbols-outlined text-[22px]">manage_accounts</span><span class="font-label-sm text-label-sm">Profile</span></a></div></nav></body></html>
